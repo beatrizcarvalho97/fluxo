@@ -32,7 +32,7 @@ Com:
 - [x] `git init` e `dotnet new gitignore` (não escreva `.gitignore` à mão)
 - [x] Criar a solution e os três projetos com `dotnet new` — build e test verdes; refs Api→Domain e Tests→ambos
 - [ ] README inicial: o que é o Fluxo (2 linhas) + como rodar
-- [ ] Commit: `chore: cria estrutura inicial da solution`
+- [x] Commit: `chore: cria estrutura inicial da solution` — `78f6d87`
 
 ### 2. Domínio (~2h)
 - [ ] `Dinheiro`: `readonly record struct Dinheiro(decimal Valor, string Moeda)` com validação no construtor (moeda de 3 letras, `Valor` finito)
